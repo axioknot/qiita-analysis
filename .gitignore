@@ -1,0 +1,7 @@
+__pycache__/
+items.jsonl
+qiita_tag_stats.csv
+qiita_tag_stats.meta.json
+qiita_tag_stats_pairs.csv
+qiita_report.html
+qiita_notify.txt
